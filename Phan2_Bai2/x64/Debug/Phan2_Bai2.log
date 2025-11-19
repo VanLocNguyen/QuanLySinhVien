@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\Van Loc\Desktop\DO_AN_TIN_HOC\Phan2_Bai2\Phan2_Bai2\main.cpp(2,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Phan2_Bai2.vcxproj -> C:\Users\Van Loc\Desktop\DO_AN_TIN_HOC\Phan2_Bai2\x64\Debug\Phan2_Bai2.exe
